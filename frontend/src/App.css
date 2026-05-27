@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.summary {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.segment {
+  padding: 18px;
+  border-radius: 12px;
+  background: white;
+  border-left: 6px solid #22c55e;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.segment.rejected {
+  opacity: 0.45;
+  border-left-color: #ef4444;
+}
+
+.segment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+button {
+  border: none;
+  background: #111827;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #374151;
+}
+
+.text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.reason {
+  background: #eefdf3;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.score {
+  color: #555;
+}
+
+.loading {
+  padding: 40px;
+}
+.rule-note {
+  background: #fff7ed;
+  padding: 12px;
+  border-radius: 8px;
+  color: #7c2d12;
+  margin-bottom: 20px;
+}

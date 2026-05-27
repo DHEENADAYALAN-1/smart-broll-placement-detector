@@ -1,0 +1,20 @@
+{
+  "video_id": "vlog_demo_001",
+  "title": "Coffee roastery day trip (sample vlog)",
+  "duration_seconds": 60.0,
+  "segments": [
+    {"id": 1, "start": 0.0, "end": 4.5, "text": "Hey everyone, welcome back to the channel, hope you're all doing amazing today."},
+    {"id": 2, "start": 4.5, "end": 10.0, "text": "So today I finally drove out to that little coffee roastery up in the hills."},
+    {"id": 3, "start": 10.0, "end": 13.5, "text": "And honestly I think the drive itself is half the reason I keep going back."},
+    {"id": 4, "start": 13.5, "end": 19.0, "text": "The road winds through these pine forests and there's one spot where you can see the whole valley below."},
+    {"id": 5, "start": 19.0, "end": 22.5, "text": "It just makes me feel really calm, like all the stress melts away."},
+    {"id": 6, "start": 22.5, "end": 28.0, "text": "When I got there they were roasting a fresh batch of Ethiopian beans right by the entrance."},
+    {"id": 7, "start": 28.0, "end": 31.5, "text": "I'm a huge believer that good coffee is really all about the small details."},
+    {"id": 8, "start": 31.5, "end": 37.0, "text": "So I grabbed a pour-over and sat out on the wooden deck overlooking the river."},
+    {"id": 9, "start": 37.0, "end": 41.0, "text": "Oh and before I forget, make sure to hit that subscribe button and ring the bell."},
+    {"id": 10, "start": 41.0, "end": 46.5, "text": "Later I wandered down to the old town where the streets were packed with these tiny vintage shops."},
+    {"id": 11, "start": 46.5, "end": 51.0, "text": "I picked up this hand-painted ceramic mug from a little stall run by an old couple."},
+    {"id": 12, "start": 51.0, "end": 55.0, "text": "It's the kind of thing that just reminds you why traveling is so worth it."},
+    {"id": 13, "start": 55.0, "end": 60.0, "text": "Alright, that's pretty much it for today, thanks so much for watching and I'll see you next time."}
+  ]
+}
